@@ -1,0 +1,20 @@
+# Ignore VSCode settings
+.vscode/
+.vscode/extensions/
+
+# Ignore system and temporary files
+AppData/
+Thumbs.db
+*.log
+*.tmp
+*.lock
+
+# Ignore node modules (nếu có)
+node_modules/
+
+# Ignore build/dist folders (nếu có)
+dist/
+build/
+
+# Ignore environment files
+.env
